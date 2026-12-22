@@ -1,0 +1,10 @@
+{
+  "id": "pandoc-gls",
+  "name": "Pandoc GLS",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Shows acronyms written as (+KEY) the way pandoc and the LaTeX glossaries package print them: first use spelled out, then short.",
+  "author": "Nico Lindemann",
+  "authorUrl": "https://github.com/nicolindemann",
+  "isDesktopOnly": false
+}

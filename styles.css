@@ -1,0 +1,7 @@
+.pandoc-gls[title] {
+  cursor: help;
+}
+
+.pandoc-gls-unknown {
+  text-decoration: underline wavy var(--text-error);
+}
